@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>October 15 — A Story for Mex</title>
+<meta name="description" content="A private little story, made for Mex.">
+<meta name="theme-color" content="#382B25">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+<div class="grain" aria-hidden="true"></div>
+<div class="curtain" id="curtain" aria-hidden="true"></div>
+<noscript><p style="padding:2rem;text-align:center">This little story needs JavaScript to be opened. Please turn it on and refresh.</p></noscript>
+
+<!-- ═════════ OPENING: THE ENVELOPE ═════════ -->
+<section class="gate" id="gate" aria-label="Opening">
+  <header class="gate__top">
+    <span>A PRIVATE LITTLE STORY</span>
+    <span class="gate__rule" aria-hidden="true"></span>
+    <span>OCTOBER 15</span>
+  </header>
+
+  <div class="gate__stage">
+    <div class="envelope-wrap" id="envWrap">
+      <button class="envelope" id="envelope" type="button" aria-label="Open the envelope addressed to Mex">
+        <span class="env__back"></span>
+        <span class="env__card" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="env__front"></span>
+        <span class="env__flap"></span>
+        <span class="env__address"><small>For</small><b>Mex</b></span>
+        <span class="env__seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.6 6.7L22 9.6l-5.5 4.6L18.2 22 12 18l-6.2 4 1.7-7.8L2 9.6l7.4-.9z" fill="currentColor"/></svg></span>
+      </button>
+      <p class="env__hint" id="envHint">Tap the envelope</p>
+    </div>
+
+    <div class="gate__card" id="gateCard" hidden>
+      <p class="gate__quote">“To the person I wasn’t looking for that day, but somehow became grateful to know…”</p>
+      <p class="gate__date">OCTOBER 15.</p>
+      <span class="gold-rule" aria-hidden="true"></span>
+      <p class="gate__line">This little story is yours, Mex.</p>
+      <button class="btn" id="enterBtn" type="button">ENTER OUR LITTLE STORY</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ PROGRESS ═════════ -->
+<nav class="progress" id="progress" aria-label="Chapters" hidden>
+  <div class="progress__line" aria-hidden="true"><span id="progressFill"></span></div>
+  <div class="progress__row">
+    <p class="progress__label" id="progressLabel" aria-live="polite">Chapter I · The Day</p>
+    <ol class="progress__dots">
+      <li><a href="#ch1" data-label="Chapter I · The Day" aria-label="Chapter I, The Day"></a></li>
+      <li><a href="#ch2" data-label="Chapter II · Four Sides of Mex" aria-label="Chapter II, Four Sides of Mex"></a></li>
+      <li><a href="#ch3" data-label="Chapter III · That Friday" aria-label="Chapter III, That Friday"></a></li>
+      <li><a href="#ch4" data-label="Chapter IV · Softer" aria-label="Chapter IV, Softer"></a></li>
+      <li><a href="#ch5" data-label="Interlude · The Scrapbook" aria-label="Interlude, The Scrapbook"></a></li>
+      <li><a href="#ch6" data-label="Chapter V · The Letter" aria-label="Chapter V, The Letter"></a></li>
+      <li><a href="#final" data-label="Final · October 15" aria-label="Final chapter, October 15"></a></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" hidden>
+
+<!-- ═════════ CHAPTER I — THE DAY (tap-through film) ═════════ -->
+<section class="chapter ch1" id="ch1" data-chapter aria-label="Chapter one, the day">
+  <div class="film" id="film" data-tone="low" tabindex="0" aria-live="polite">
+    <div class="film__grain" aria-hidden="true"></div>
+
+    <div class="scene" data-tone="low" data-cta="Begin">
+      <p class="eyebrow">Chapter I · The Day</p>
+      <h2 class="line">An ordinary day. <em>An unexpected encounter.</em></h2>
+    </div>
+
+    <div class="scene" data-tone="low">
+      <p class="date-mark">OCTOBER 15</p>
+      <p class="line big">I was going through one of the <em>lowest moments</em> of my life.</p>
+    </div>
+
+    <div class="scene" data-tone="low">
+      <p class="line">I stepped into a matatu wanting nothing more than to get <em>home</em>.</p>
+      <p class="line small">No conversations. No company.</p>
+    </div>
+
+    <div class="scene" data-tone="low" data-cta="Glance up…">
+      <div class="seats" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="me"></i></div>
+      <p class="line">I chose the back seat on purpose.</p>
+      <p class="line small">I wanted to be alone.</p>
+    </div>
+
+    <div class="scene" data-tone="dawn">
+      <p class="line huge"><em>Then I glanced at him.</em></p>
+    </div>
+
+    <div class="scene" data-tone="dawn">
+      <p class="line">I noticed Mex —</p>
+      <p class="line small">although my heart was still focused on getting home.</p>
+    </div>
+
+    <!-- Optional scene: appears only if assets/videos/00-day.mp4 exists -->
+    <div class="scene scene--day" id="dayScene" data-tone="dawn" data-skip="1">
+      <p class="eyebrow">A moment from that day</p>
+      <button class="daycard" id="dayCard" type="button" aria-label="Play a video from October 15">
+        <video class="daycard__vid" id="dayVid" muted playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="vcard__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+      </button>
+      <p class="line small">The day I wasn’t looking for.</p>
+    </div>
+
+    <div class="scene" data-tone="warm">
+      <div class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="line">Somehow, we ended up <em>walking home together</em> that night.</p>
+    </div>
+
+    <div class="scene" data-tone="warm">
+      <p class="line">It wasn’t an easy night.</p>
+      <p class="line small">I broke down, and I prayed to God for one more chance to spend time with Mex and get to know him better.</p>
+    </div>
+
+    <div class="scene" data-tone="warm" data-cta="Turn the page" data-last>
+      <p class="line">I had given him my number, but he didn’t text right away.</p>
+      <p class="line small"><em>I wondered whether I would hear from him again.</em></p>
+    </div>
+
+    <div class="film__ui">
+      <button class="film__back" id="filmBack" type="button" aria-label="Previous scene" disabled>←</button>
+      <span class="film__count" id="filmCount" aria-hidden="true">1 / 9</span>
+      <button class="film__next" id="filmNext" type="button">Begin</button>
+    </div>
+    <p class="film__tap" id="filmTap" aria-hidden="true">tap anywhere to continue</p>
+  </div>
+</section>
+
+<!-- ═════════ CHAPTER II — FOUR SIDES OF MEX ═════════ -->
+<section class="chapter ch2" id="ch2" data-chapter aria-label="Chapter two, four sides of Mex">
+  <header class="ch-head reveal">
+    <p class="eyebrow">Chapter II</p>
+    <h2>Four sides <em>of Mex</em></h2>
+    <span class="gold-rule" aria-hidden="true"></span>
+    <p class="sub">A small collection of real moments. Tap a frame to open it.</p>
+  </header>
+
+  <div class="reel" id="reel">
+    <article class="vcard reveal" data-i="0" data-base="01-joyful" data-poster="assets/posters/01-joyful.jpg">
+      <button class="vcard__btn" type="button" aria-label="Open video one: The Joyful Mex">
+        <video class="vcard__vid" muted playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="vcard__shade"></span>
+        <span class="vcard__num">01</span>
+        <span class="vcard__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+        <span class="vcard__meta"><small>The</small><b>Joyful Mex</b></span>
+        <span class="vcard__missing">Video 01<br><small>assets/videos/01-joyful.mp4</small></span>
+      </button>
+    </article>
+    <article class="vcard reveal" data-i="1" data-base="02-ambitious" data-poster="assets/posters/02-ambitious.jpg">
+      <button class="vcard__btn" type="button" aria-label="Open video two: The Ambitious Mex">
+        <video class="vcard__vid" muted playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="vcard__shade"></span>
+        <span class="vcard__num">02</span>
+        <span class="vcard__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+        <span class="vcard__meta"><small>The</small><b>Ambitious Mex</b></span>
+        <span class="vcard__missing">Video 02<br><small>assets/videos/02-ambitious.mp4</small></span>
+      </button>
+    </article>
+    <article class="vcard reveal" data-i="2" data-base="03-smile" data-poster="assets/posters/03-smile.jpg">
+      <button class="vcard__btn" type="button" aria-label="Open video three: That Smile">
+        <video class="vcard__vid" muted playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="vcard__shade"></span>
+        <span class="vcard__num">03</span>
+        <span class="vcard__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+        <span class="vcard__meta"><small>That</small><b>Smile</b></span>
+        <span class="vcard__missing">Video 03<br><small>assets/videos/03-smile.mp4</small></span>
+      </button>
+    </article>
+    <article class="vcard reveal" data-i="3" data-base="04-real" data-poster="assets/posters/04-real.jpg" data-optional hidden>
+      <button class="vcard__btn" type="button" aria-label="Open video four: The Real Mex">
+        <video class="vcard__vid" muted playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="vcard__shade"></span>
+        <span class="vcard__num">04</span>
+        <span class="vcard__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+        <span class="vcard__meta"><small>The</small><b>Real Mex</b></span>
+        <span class="vcard__missing">Video 04<br><small>assets/videos/04-real.mp4</small></span>
+      </button>
+    </article>
+    <!-- Bonus card: only appears if assets/videos/05-dance.mp4 exists -->
+    <article class="vcard vcard--bonus reveal" data-i="4" data-base="05-dance" data-poster="assets/posters/05-dance.jpg" data-optional hidden>
+      <button class="vcard__btn" type="button" aria-label="Open the bonus video: Us, trying to dance">
+        <video class="vcard__vid" muted playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="vcard__shade"></span>
+        <span class="vcard__num">+</span>
+        <span class="vcard__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+        <span class="vcard__meta"><small>Bonus</small><b>Us, Trying to Dance</b></span>
+      </button>
+    </article>
+  </div>
+  <p class="swipe-hint" aria-hidden="true">swipe <span>→</span></p>
+</section>
+
+<!-- ═════════ CHAPTER III — THAT FRIDAY ═════════ -->
+<section class="chapter ch3" id="ch3" data-chapter aria-label="Chapter three, that Friday">
+  <button class="star" id="star" type="button" aria-label="A small gold star. Tap it."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.7L22 9.6l-5.5 4.6L18.2 22 12 18l-6.2 4 1.7-7.8L2 9.6l7.4-.9z" fill="currentColor"/></svg></button>
+
+  <header class="ch-head reveal">
+    <p class="eyebrow">Chapter III</p>
+    <h2>Then, <em>my phone lit up.</em></h2>
+    <span class="gold-rule" aria-hidden="true"></span>
+  </header>
+
+  <div class="phone-stage reveal">
+    <div class="phone" id="phone" data-state="off">
+      <div class="phone__notch" aria-hidden="true"></div>
+      <button class="phone__screen" id="phoneScreen" type="button" aria-label="Wake the phone screen">
+        <span class="phone__wake" id="phoneWake">tap to wake</span>
+        <span class="phone__lock" aria-hidden="true">
+          <small>Friday</small>
+          <b>8 — 9 PM</b>
+        </span>
+      </button>
+      <button class="notif" id="notif" type="button" aria-label="Open the notification from Mex" hidden>
+        <span class="notif__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 011 1v10a1 1 0 01-1 1H9l-5 4v-4a1 1 0 01-1-1V6a1 1 0 011-1z" fill="currentColor"/></svg></span>
+        <span class="notif__body">
+          <span class="notif__top"><small>MESSAGES</small><small>now</small></span>
+          <b>Mex</b>
+          <span class="notif__redact" aria-hidden="true"><i></i><i></i></span>
+        </span>
+      </button>
+      <p class="phone__private" id="phonePrivate" aria-hidden="true">What he wrote is mine to keep.</p>
+    </div>
+    <p class="phone-hint" id="phoneHint">Tap the screen.</p>
+  </div>
+
+  <div class="friday-text" id="fridayText" aria-live="polite">
+    <p class="ft ft1">Friday came.</p>
+    <p class="ft ft2">Somewhere around eight or nine in the evening, my phone lit up.</p>
+    <p class="ft ft3">It was Mex.</p>
+    <p class="ft ft4"><em>I remember smiling.</em></p>
+  </div>
+</section>
+
+<!-- ═════════ CHAPTER IV — SOFTER ═════════ -->
+<section class="chapter ch4" id="ch4" data-chapter aria-label="Chapter four, what you brought into my life">
+  <figure class="hero" id="hero">
+    <img id="heroImg" alt="Mex, full-width portrait" decoding="async">
+    <div class="hero__fallback" aria-hidden="true"></div>
+    <figcaption class="hero__cap">
+      <p class="eyebrow">Chapter IV · What you brought into my life</p>
+      <h2>Some people make <em>life feel softer.</em></h2>
+    </figcaption>
+  </figure>
+
+  <div class="softer">
+    <p class="softer__lead reveal">Somewhere between that first matatu ride and now, my days changed.</p>
+    <ul class="softer__list">
+      <li class="reveal"><b>Calmness</b><span>where there was noise.</span></li>
+      <li class="reveal"><b>Peace</b><span>where there was heaviness.</span></li>
+      <li class="reveal"><b>Happiness</b><span>in the small, ordinary moments.</span></li>
+      <li class="reveal"><b>Appreciated</b><span>— a feeling I’m grateful for.</span></li>
+    </ul>
+  </div>
+
+  <div class="adore-wrap">
+    <header class="ch-head reveal">
+      <p class="eyebrow">Four things</p>
+      <h3>I adore about you</h3>
+      <p class="sub">Tap each card. <span id="adoreCount" aria-live="polite">0 of 4 opened</span></p>
+    </header>
+    <div class="adore-grid">
+      <button class="adore reveal" type="button" aria-pressed="false">
+        <span class="adore__inner">
+          <span class="adore__face adore__front"><small>No. 1</small><b>Your Strength</b><i>tap to open</i></span>
+          <span class="adore__face adore__back"><p>I admire the strength in you, even in moments when life asks a lot of you. I hope you always remember that you deserve care, too.</p></span>
+        </span>
+      </button>
+      <button class="adore reveal" type="button" aria-pressed="false">
+        <span class="adore__inner">
+          <span class="adore__face adore__front"><small>No. 2</small><b>Your Energy</b><i>tap to open</i></span>
+          <span class="adore__face adore__back"><p>There's something beautiful about the life and happiness you bring into moments. Never lose that part of yourself.</p></span>
+        </span>
+      </button>
+      <button class="adore reveal" type="button" aria-pressed="false">
+        <span class="adore__inner">
+          <span class="adore__face adore__front"><small>No. 3</small><b>Yourself</b><i>tap to open</i></span>
+          <span class="adore__face adore__back"><p>Not a particular thing you do or achieve. Just you. I wouldn't want you to be anyone else.</p></span>
+        </span>
+      </button>
+      <button class="adore reveal" type="button" aria-pressed="false">
+        <span class="adore__inner">
+          <span class="adore__face adore__front"><small>No. 4</small><b>Your Way of Caring</b><i>tap to open</i></span>
+          <span class="adore__face adore__back"><p>I appreciate the little ways you show care. Sometimes the smallest gestures mean more than words can explain.</p></span>
+        </span>
+      </button>
+    </div>
+    <p class="adore-done" id="adoreDone" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- ═════════ INTERLUDE — SCRAPBOOK ═════════ -->
+<section class="chapter ch5" id="ch5" data-chapter aria-label="Interlude, the scrapbook">
+  <header class="ch-head reveal">
+    <p class="eyebrow">Interlude</p>
+    <h2>The <em>scrapbook</em></h2>
+    <span class="gold-rule" aria-hidden="true"></span>
+    <p class="sub">Tap a photograph to hold it up to the light.</p>
+  </header>
+  <div class="scrap" id="scrap"></div>
+  <p class="scrap-empty" id="scrapEmpty" hidden>Photographs will appear here once they are added to <code>assets/photos/</code>.</p>
+</section>
+
+<!-- ═════════ CHAPTER V — THE LETTER ═════════ -->
+<section class="chapter ch6" id="ch6" data-chapter aria-label="Chapter five, a letter for Mex">
+  <header class="ch-head reveal">
+    <p class="eyebrow">Chapter V</p>
+    <h2>Something I <em>wanted you to know.</em></h2>
+    <span class="gold-rule" aria-hidden="true"></span>
+  </header>
+
+  <div class="sealed" id="sealed">
+    <button class="sealed__env" id="sealedBtn" type="button" aria-label="Break the seal and open the letter">
+      <span class="sealed__back"></span>
+      <span class="sealed__paper" aria-hidden="true"></span>
+      <span class="sealed__front"></span>
+      <span class="sealed__flap"></span>
+      <span class="sealed__seal" aria-hidden="true">T</span>
+    </button>
+    <p class="sealed__hint" id="sealedHint">Tap the seal</p>
+  </div>
+
+  <div class="letter-sheet" id="letterSheet" aria-hidden="true">
+    <!-- Letter audio: appears only if assets/audio/letter.mp3 (or .m4a/.ogg/.wav) exists. Never autoplays. -->
+    <div class="vplayer" id="audioPlayer" hidden>
+      <button class="vplayer__btn" id="apPlay" type="button" aria-label="Play the audio">
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>
+      </button>
+      <div class="vplayer__main">
+        <p class="vplayer__label">Listen while you read</p>
+        <div class="vplayer__row">
+          <input class="seek" id="apSeek" type="range" min="0" max="1000" value="0" step="1" aria-label="Audio progress">
+          <span class="vplayer__time"><span id="apCur">0:00</span> / <span id="apDur">0:00</span></span>
+        </div>
+      </div>
+    </div>
+    <audio id="letterAudio" preload="metadata"></audio>
+    <article class="letter" id="letter" aria-label="Letter to Mex">
+      <div class="letter__body" id="letterBody" lang="en">
+        <p>My love ❤️</p>
+        <p>My Mex,</p>
+        <p>I don't know how to say this perfectly, but I'll just say it from my heart.</p>
+        <p>Since you came into my life, everything feels lighter. You make my ordinary days feel special, even when we're just talking about small things.</p>
+        <p>I love how you make me laugh, how you listen to me, and how you make me feel safe and seen. With you, I don't have to pretend. I can just be me.</p>
+        <p>I don't know what tomorrow holds, but I know I want you in it. I want to grow with you, pray with you, laugh with you, and build something beautiful with you.</p>
+        <p>Thank you for being you. Thank you for the happiness you bring into my life and for all the little ways you make me feel loved.</p>
+        <p>You are my favourite person, my peace, and someone I am genuinely grateful to have in my life.</p>
+        <p class="letter__close">Forever yours,</p>
+        <p class="letter__sig">Tiffany <span class="emo">❤️</span></p>
+      </div>
+    </article>
+    <!-- Editing tools: visible only when the address ends with ?edit -->
+    <div class="editbar" id="editBar" hidden>
+      <button class="chip" id="editToggle" type="button">Edit letter</button>
+      <button class="chip" id="editSave" type="button" disabled>Save</button>
+      <button class="chip" id="editReset" type="button">Restore original</button>
+      <button class="chip" id="editCopy" type="button">Copy text</button>
+      <span class="editbar__msg" id="editMsg" role="status"></span>
+    </div>
+    <div class="ch6__next"><button class="btn btn--ghost" id="toFinal" type="button">ONE LAST THING ↓</button></div>
+  </div>
+</section>
+
+<!-- ═════════ FINAL — OCTOBER 15 ═════════ -->
+<section class="final" id="final" data-chapter aria-label="Final chapter, October 15">
+  <div class="final__stars" aria-hidden="true"></div>
+  <div class="final__inner" id="finalInner">
+    <p class="fl fl1">Some encounters become <em>memories.</em></p>
+    <p class="fl fl2">Some become <em>stories.</em></p>
+    <p class="fl fl3">And some become people we’re <em>grateful to have met.</em></p>
+    <span class="gold-rule fl fl4" aria-hidden="true"></span>
+    <p class="fl fl5">Thank you for being part of my story, Mex.</p>
+    <p class="fl fl6">With love, <span>Tiffany.</span></p>
+  </div>
+  <div class="final__end" id="finalEnd" aria-hidden="true">
+    <p>OCTOBER 15</p>
+  </div>
+  <div class="final__actions" id="finalActions">
+    <button class="btn btn--ghost" id="replayFinal" type="button">READ IT AGAIN</button>
+    <button class="btn btn--ghost" id="restartAll" type="button">BEGIN THE STORY AGAIN</button>
+  </div>
+</section>
+
+</main>
+
+<!-- ═════════ VIDEO VIEWER ═════════ -->
+<div class="modal" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vTitle" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="viewer">
+    <button class="modal__close" type="button" data-close aria-label="Close video">✕</button>
+    <p class="viewer__num" id="vNum">No. 01</p>
+    <h3 class="viewer__title" id="vTitle"></h3>
+    <div class="viewer__frame" id="vFrame">
+      <video id="vVideo" controls playsinline preload="metadata" controlslist="nodownload"></video>
+      <button class="viewer__play" id="vPlay" type="button" aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+      <div class="viewer__missing" id="vMissing" hidden>This memory is on its way.<br><small id="vMissingPath"></small></div>
+    </div>
+    <p class="viewer__cap" id="vCap"></p>
+    <div class="viewer__nav">
+      <button type="button" id="vPrev" aria-label="Previous video">←</button>
+      <span id="vCount" aria-hidden="true">1 / 4</span>
+      <button type="button" id="vNext" aria-label="Next video">→</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ PHOTO LIGHTBOX ═════════ -->
+<div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph" hidden>
+  <div class="modal__scrim" data-close></div>
+  <figure class="lightbox">
+    <button class="modal__close" type="button" data-close aria-label="Close photograph">✕</button>
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+    <div class="viewer__nav">
+      <button type="button" id="lbPrev" aria-label="Previous photograph">←</button>
+      <span id="lbCount" aria-hidden="true"></span>
+      <button type="button" id="lbNext" aria-label="Next photograph">→</button>
+    </div>
+  </figure>
+</div>
+
+<!-- ═════════ HIDDEN STAR MESSAGE ═════════ -->
+<div class="modal" id="starModal" role="dialog" aria-modal="true" aria-labelledby="starTitle" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="starcard">
+    <span class="starcard__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.6 6.7L22 9.6l-5.5 4.6L18.2 22 12 18l-6.2 4 1.7-7.8L2 9.6l7.4-.9z" fill="currentColor"/></svg></span>
+    <p class="eyebrow" id="starTitle">You found it, Mex.</p>
+    <p class="starcard__msg">Some of the best things aren’t loud. They’re small, and quiet, and easy to miss — like the day I almost didn’t look up.</p>
+    <p class="starcard__msg"><em>I’m so glad I did.</em></p>
+    <p class="starcard__sig">— T.</p>
+    <button class="btn btn--ghost" type="button" data-close>CLOSE</button>
+  </div>
+</div>
+
+<!-- Compact audio controls: shown only while the audio has started and the main player is scrolled out of view -->
+<div class="mini" id="miniPlayer" role="group" aria-label="Audio controls">
+  <button class="mini__btn" id="miniPlay" type="button" aria-label="Play the audio">
+    <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+    <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>
+  </button>
+  <span class="mini__bar" aria-hidden="true"><span id="miniFill"></span></span>
+  <span class="mini__time" id="miniTime" aria-hidden="true">0:00</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
